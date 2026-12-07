@@ -1,0 +1,31 @@
+atribuicoes,caracteres,modo,carimbos,segundos
+1,88,eficiente,1070,0.001
+1,88,burocracia 1,12764,0.005
+1,88,burocracia 2,2434897,0.3
+1,88,burocracia 3,2454876,0.32
+1,88,burocracia 4,5041911,0.606
+2,106,eficiente,1209,0.001
+2,106,burocracia 1,17327,0.003
+2,106,burocracia 2,3273109,0.321
+2,106,burocracia 3,3300018,0.419
+2,106,burocracia 4,6868066,0.918
+4,142,eficiente,1487,0.001
+4,142,burocracia 1,28580,0.004
+4,142,burocracia 2,4956043,0.76
+4,142,burocracia 3,4997160,0.883
+4,142,burocracia 4,10527630,1.913
+8,214,eficiente,2043,0.002
+8,214,burocracia 1,59594,0.008
+8,214,burocracia 2,8347951,1.25
+8,214,burocracia 3,8418876,0.934
+8,214,burocracia 4,17875774,2.155
+16,358,eficiente,3155,0.001
+16,358,burocracia 1,155654,0.007
+16,358,burocracia 2,15235927,2.273
+16,358,burocracia 3,15372036,2.394
+16,358,burocracia 4,32688126,4.676
+32,646,eficiente,5379,0.004
+32,646,burocracia 1,483902,0.015
+32,646,burocracia 2,29428519,3.916
+32,646,burocracia 3,29717268,3.978
+32,646,burocracia 4,62777086,9.121

@@ -1,0 +1,24 @@
+PROCESSO maior_de_tres
+  DECLARO x COMO INTEIRO;
+  DECLARO y COMO INTEIRO;
+  DECLARO z COMO INTEIRO;
+  DECLARO maior COMO INTEIRO;
+  DECLARO achou COMO LOGICO;
+  REQUEIRA x;
+  REQUEIRA y;
+  REQUEIRA z;
+  maior RECEBE x;
+  SE y > maior DEFERIDO
+    maior RECEBE y;
+  FIMSE;
+  SE z > maior DEFERIDO
+    maior RECEBE z;
+  FIMSE;
+  achou RECEBE maior = 42;
+  SE NAO achou DEFERIDO
+    PUBLIQUE "o maior nao e 42";
+  INDEFERIDO
+    PUBLIQUE "o maior e 42";
+  FIMSE;
+  PUBLIQUE maior;
+ARQUIVESE.

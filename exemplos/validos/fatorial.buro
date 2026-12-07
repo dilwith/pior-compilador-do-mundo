@@ -1,0 +1,17 @@
+PROCESSO fatorial
+  OBS: calcula o fatorial do numero requerido pelo cidadao
+  DECLARO n COMO INTEIRO;
+  DECLARO acumulado COMO INTEIRO;
+  REQUEIRA n;
+  acumulado RECEBE 1;
+  ENQUANTO n > 1 TRAMITE
+    acumulado RECEBE acumulado * n;
+    n RECEBE n - 1;
+  FIMENQUANTO;
+  SE acumulado > 100 DEFERIDO
+    PUBLIQUE "resultado alto:";
+  INDEFERIDO
+    PUBLIQUE "resultado baixo:";
+  FIMSE;
+  PUBLIQUE acumulado;
+ARQUIVESE.

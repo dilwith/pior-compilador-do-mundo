@@ -1,0 +1,17 @@
+PROCESSO fibonacci
+  OBS: publica os n primeiros termos da sequencia de Fibonacci
+  DECLARO n COMO INTEIRO;
+  DECLARO a COMO INTEIRO;
+  DECLARO b COMO INTEIRO;
+  DECLARO aux COMO INTEIRO;
+  REQUEIRA n;
+  a RECEBE 0;
+  b RECEBE 1;
+  ENQUANTO n > 0 TRAMITE
+    PUBLIQUE a;
+    aux RECEBE a + b;
+    a RECEBE b;
+    b RECEBE aux;
+    n RECEBE n - 1;
+  FIMENQUANTO;
+ARQUIVESE.

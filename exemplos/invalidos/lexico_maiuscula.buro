@@ -1,0 +1,4 @@
+PROCESSO maiuscula
+  DECLARO total COMO INTEIRO;
+  Total RECEBE 1;
+ARQUIVESE.

@@ -1,0 +1,20 @@
+# Burocrês em BNF para o analisador SLR: com recursão à esquerda,
+# a forma natural para análise ascendente. Mesmo formato de gramatica_ll1.bnf.
+
+Programa      -> 'PROCESSO' IDENT Declaracoes Comandos 'ARQUIVESE' '.'
+Declaracoes   -> Declaracoes Declaracao | ε
+Declaracao    -> 'DECLARO' IDENT 'COMO' Tipo ';'
+Tipo          -> 'INTEIRO' | 'LOGICO'
+Comandos      -> Comandos Comando | ε
+Comando       -> Atribuicao | Condicional | Repeticao | Saida | Entrada
+Atribuicao    -> IDENT 'RECEBE' Expressao ';'
+Condicional   -> 'SE' Expressao 'DEFERIDO' Comandos 'FIMSE' ';'
+               | 'SE' Expressao 'DEFERIDO' Comandos 'INDEFERIDO' Comandos 'FIMSE' ';'
+Repeticao     -> 'ENQUANTO' Expressao 'TRAMITE' Comandos 'FIMENQUANTO' ';'
+Saida         -> 'PUBLIQUE' Expressao ';' | 'PUBLIQUE' TEXTO ';'
+Entrada       -> 'REQUEIRA' IDENT ';'
+Expressao     -> Soma OpRel Soma | Soma
+OpRel         -> '=' | '<>' | '<' | '<=' | '>' | '>='
+Soma          -> Soma '+' Termo | Soma '-' Termo | Termo
+Termo         -> Termo '*' Fator | Termo '/' Fator | Fator
+Fator         -> NUMERO | IDENT | 'VERDADE' | 'MENTIRA' | '(' Expressao ')' | 'NAO' Fator

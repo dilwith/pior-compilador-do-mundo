@@ -1,0 +1,4 @@
+PROCESSO sem_cadastro
+  DECLARO n COMO INTEIRO;
+  x RECEBE 1;
+ARQUIVESE.

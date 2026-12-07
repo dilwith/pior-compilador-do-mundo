@@ -1,0 +1,14 @@
+PROCESSO mdc
+  OBS: algoritmo de Euclides; o resto e calculado com divisao inteira
+  DECLARO a COMO INTEIRO;
+  DECLARO b COMO INTEIRO;
+  DECLARO resto COMO INTEIRO;
+  REQUEIRA a;
+  REQUEIRA b;
+  ENQUANTO b <> 0 TRAMITE
+    resto RECEBE a - (a / b) * b;
+    a RECEBE b;
+    b RECEBE resto;
+  FIMENQUANTO;
+  PUBLIQUE a;
+ARQUIVESE.

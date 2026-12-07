@@ -1,0 +1,7 @@
+PROCESSO condicao_inteira
+  DECLARO n COMO INTEIRO;
+  n RECEBE 1;
+  SE n DEFERIDO
+    PUBLIQUE n;
+  FIMSE;
+ARQUIVESE.

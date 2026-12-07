@@ -1,0 +1,4 @@
+PROCESSO caractere_invalido
+  DECLARO n COMO INTEIRO;
+  n RECEBE 5 @ 2;
+ARQUIVESE.

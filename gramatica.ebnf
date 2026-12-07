@@ -1,0 +1,26 @@
+(* Gramática da linguagem Burocrês, versão EBNF (para leitura humana).      *)
+(* As versões BNF para o LL(1) e para o SLR ficam em gramatica_ll1.bnf e    *)
+(* gramatica_slr.bnf, e os analisadores são gerados a partir delas.         *)
+
+programa     = "PROCESSO" IDENT { declaracao } { comando } "ARQUIVESE" "." ;
+declaracao   = "DECLARO" IDENT "COMO" tipo ";" ;
+tipo         = "INTEIRO" | "LOGICO" ;
+comando      = atribuicao | condicional | repeticao | saida | entrada ;
+atribuicao   = IDENT "RECEBE" expressao ";" ;
+condicional  = "SE" expressao "DEFERIDO" { comando }
+               [ "INDEFERIDO" { comando } ] "FIMSE" ";" ;
+repeticao    = "ENQUANTO" expressao "TRAMITE" { comando } "FIMENQUANTO" ";" ;
+saida        = "PUBLIQUE" ( expressao | TEXTO ) ";" ;
+entrada      = "REQUEIRA" IDENT ";" ;
+expressao    = soma [ op_rel soma ] ;
+op_rel       = "=" | "<>" | "<" | "<=" | ">" | ">=" ;
+soma         = termo { ( "+" | "-" ) termo } ;
+termo        = fator { ( "*" | "/" ) fator } ;
+fator        = NUMERO | IDENT | "VERDADE" | "MENTIRA"
+             | "(" expressao ")" | "NAO" fator ;
+
+(* Tokens                                                                   *)
+(* IDENT   = [a-z_][a-z0-9_]*                                               *)
+(* NUMERO  = [0-9]+                                                         *)
+(* TEXTO   = "[^"\n]*"                                                      *)
+(* Comentário: OBS: até o fim da linha. Espaços e quebras são descartados.  *)

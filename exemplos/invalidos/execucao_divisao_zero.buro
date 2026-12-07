@@ -1,0 +1,5 @@
+PROCESSO divisao_por_zero
+  DECLARO n COMO INTEIRO;
+  n RECEBE 10;
+  n RECEBE n / 0;
+ARQUIVESE.

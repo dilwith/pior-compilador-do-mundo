@@ -1,0 +1,5 @@
+PROCESSO sem_ponto_e_virgula
+  DECLARO n COMO INTEIRO;
+  n RECEBE 5
+  PUBLIQUE n;
+ARQUIVESE.

@@ -1,0 +1,25 @@
+# Burocrês em BNF para o analisador LL(1): sem recursão à esquerda e fatorada.
+# Formato: Cabeca -> simbolo simbolo ... | alternativa ...   (ε = vazio)
+# Terminais entre aspas simples; IDENT, NUMERO e TEXTO são classes de token.
+
+Programa      -> 'PROCESSO' IDENT Declaracoes Comandos 'ARQUIVESE' '.'
+Declaracoes   -> Declaracao Declaracoes | ε
+Declaracao    -> 'DECLARO' IDENT 'COMO' Tipo ';'
+Tipo          -> 'INTEIRO' | 'LOGICO'
+Comandos      -> Comando Comandos | ε
+Comando       -> Atribuicao | Condicional | Repeticao | Saida | Entrada
+Atribuicao    -> IDENT 'RECEBE' Expressao ';'
+Condicional   -> 'SE' Expressao 'DEFERIDO' Comandos Senao 'FIMSE' ';'
+Senao         -> 'INDEFERIDO' Comandos | ε
+Repeticao     -> 'ENQUANTO' Expressao 'TRAMITE' Comandos 'FIMENQUANTO' ';'
+Saida         -> 'PUBLIQUE' Publicavel ';'
+Publicavel    -> Expressao | TEXTO
+Entrada       -> 'REQUEIRA' IDENT ';'
+Expressao     -> Soma ExpressaoRel
+ExpressaoRel  -> OpRel Soma | ε
+OpRel         -> '=' | '<>' | '<' | '<=' | '>' | '>='
+Soma          -> Termo SomaLinha
+SomaLinha     -> '+' Termo SomaLinha | '-' Termo SomaLinha | ε
+Termo         -> Fator TermoLinha
+TermoLinha    -> '*' Fator TermoLinha | '/' Fator TermoLinha | ε
+Fator         -> NUMERO | IDENT | 'VERDADE' | 'MENTIRA' | '(' Expressao ')' | 'NAO' Fator

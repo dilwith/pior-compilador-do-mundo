@@ -1,0 +1,12 @@
+PROCESSO precedencia
+  OBS: confere precedencia e associatividade a esquerda
+  DECLARO x COMO INTEIRO;
+  x RECEBE 20 - 5 - 3;
+  PUBLIQUE x;
+  PUBLIQUE 2 + 3 * 4;
+  PUBLIQUE 100 / 10 / 5;
+  PUBLIQUE 7 - 10;
+  PUBLIQUE (0 - 7) / 2;
+  PUBLIQUE NAO (x = 12);
+  PUBLIQUE x >= 12;
+ARQUIVESE.

@@ -1,0 +1,4 @@
+PROCESSO parenteses
+  OBS: cinco niveis de parenteses; a 1a instancia faz cerca de 8^5 = 32.768 vezes mais trabalho
+  PUBLIQUE (((((1 + 2))))) * 3;
+ARQUIVESE.
